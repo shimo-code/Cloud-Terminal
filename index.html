@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Cloud Terminal Demo</title>
+  <style>
+    body {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    #terminal {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Terminal container -->
+  <div id="terminal"></div>
+
+  <!-- Introduce Terminal Scripts -->
+  <script src="main.js"></script>
+
+  <!-- Initialize Terminal -->
+  <script>
+    window.createCloudTerminal('terminal', {
+      system: 'win'  // Optional: 'linux' | 'windows' | 'macos'| 'win'
+    });
+  </script>
+
+</body>
+</html>
